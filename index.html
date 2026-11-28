@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ULLC</title>
+<link rel="manifest" href="manifest.json">
+<link rel="icon" href="icon-192.png">
+<link rel="apple-touch-icon" href="icon-180.png">
+<meta name="theme-color" content="#0d1321">
+<style>html,body{margin:0;height:100%;overflow:hidden;background:#0d1321}iframe{position:fixed;border:0;top:-8px;left:-4px;width:calc(100% + 8px);height:calc(100% + 51px)}</style>
+</head>
+<body>
+<iframe id="app" title="ULLC" allow="clipboard-read; clipboard-write"></iframe>
+<script>
+// link app
+const APP_URL = "https://ullcoperation.streamlit.app";
+document.getElementById("app").src = APP_URL.replace(/\/+$/, "") + "/?embed=true";
+if ("serviceWorker" in navigator) navigator.serviceWorker.register("sw.js");
+</script>
+</body>
+</html>
